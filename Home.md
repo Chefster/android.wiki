@@ -10,7 +10,7 @@
 *  Follow Instruction steps
 *  Watch videos of your selected dish
 
-### And Chefster's Speciel Feature
+### And Chefster's Special Feature
 
 ###  Chef’s Approach Time Management
 * Chefster will instruct you Step by Step so you can make up to three dishes simultaneously
@@ -19,5 +19,7 @@
 * Chefster will guide you all the way to your delicious meal
 
 # Have a Chef's Day.
+
+[![Screenshot_2016-11-24-12-13-26-1.png](https://s14.postimg.org/9xxxwkcgh/Screenshot_2016_11_24_12_13_26_1.png)](https://postimg.org/image/vx4cjrtal/)
 
 ***
