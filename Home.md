@@ -1,4 +1,4 @@
-#
+***
  ![](http://gochefster.com/site/wp-content/uploads/2016/03/chefster-logo-360x76.png)
 ***
 ## Chefster is a time saving, fun and cool Android app to make your time in the kitchen fun and short!
